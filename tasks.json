@@ -1,0 +1,20 @@
+[
+    {
+        "taskname": "Standup",
+        "deadline": "00:35",
+        "timezone": "Asia/Kolkata",
+        "alert_sent": "30"
+    },
+    {
+        "taskname": "Standup",
+        "deadline": "00:35",
+        "timezone": "Asia/Kolkata",
+        "alert_sent": ""
+    },
+    {
+        "taskname": "Standup",
+        "deadline": "1:40",
+        "timezone": "Asia/Kolkata",
+        "alert_sent": "60,30"
+    }
+]
